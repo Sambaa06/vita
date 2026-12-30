@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VITA · Le médecin avant la mort</title>
+<meta name="description" content="À Dakar, VITA prévient les secouristes les plus proches pendant que vous appelez le 1515. Prototype étudiant, École Polytechnique de Thiès.">
+<meta name="theme-color" content="#0a2a5c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/vita.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/vita-192.png">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/telephone.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-accueil">
+<header class="haut">
+  <a class="logo" href="index.html" aria-label="VITA, accueil">VITA<svg viewBox="0 0 62 30" aria-hidden="true"><path d="M2 17h17l4-6 5 15 6-24 5 19 3-4h18"/></svg></a>
+  <nav aria-label="Sections"><a href="#vide">Le problème</a><a href="#application">L’application</a><a href="#limites">Nos limites</a><a href="#suite">La suite</a></nav>
+  <a class="btn plein" href="demo.html">Voir la démo</a>
+</header>
+
+<main>
+<section class="une">
+  <canvas id="carte-une" aria-hidden="true"></canvas>
+  <div class="une-texte">
+    <h1>Le médecin avant la&nbsp;mort.</h1>
+    <p>À Dakar, quand quelqu’un s’effondre, VITA prévient les secouristes les plus proches pendant que vous appelez le&nbsp;1515.</p>
+    <div class="actions"><a class="btn plein" href="demo.html">Voir la démo</a><a class="btn contour" href="app.html">Essayer l’application</a></div>
+  </div>
+  <p class="une-legende"><b id="leg-titre"></b><span id="leg-texte"></span><small>Simulation dans les rues réelles de la Médina</small></p>
+</section>
+
+<section class="vide" id="vide">
+  <h2>Entre l’appel et l’ambulance, il n’y a que les gens autour.</h2>
+  <div class="vide-corps">
+    <p>Le SAMU décide, envoie et transporte. Il ne peut pas être sur place dans la première minute. Pourtant, après un arrêt cardiaque, chaque minute gagnée avant un massage efficace peut augmenter les chances de survie de <b>10&nbsp;%</b>.</p>
+    <dl>
+      <div><dt>Accra, Ghana</dt><dd>17 min</dd><p>Délai moyen d’une ambulance en 2014, pour un objectif de 8 minutes.</p></div>
+      <div class="creux"><dt>Dakar</dt><dd>?</dd><p>Aucun chiffre public. VITA peut aider à mesurer ce délai, quartier par quartier.</p></div>
+    </dl>
+  </div>
+</section>
+
+<section class="app-section" id="application">
+  <div class="scene"><div class="coque"><div id="tel-vitrine"></div></div></div>
+  <div class="chapitres">
+    <article data-ecran="suivi"><h2>Alerter</h2><p>Un appui de trois secondes, le type d’urgence, et l’alerte part. VITA prévient les quatre secouristes qui arriveront le plus vite par les rues, pas à vol d’oiseau.</p><p>Vous suivez l’arrivée et vous voyez les gestes à faire en attendant.</p></article>
+    <article data-ecran="module"><h2>Apprendre</h2><p>Douze modules de quelques minutes, de l’arrêt cardiaque à la brûlure, tirés de recommandations officielles. Des mises en situation, des idées reçues à démonter, une attestation de sensibilisation.</p><p>Tout fonctionne sans réseau, avec les consignes clés en français et en wolof.</p></article>
+    <article data-ecran="score"><h2>S’engager</h2><p>Chaque module réussi et chaque intervention confirmée alimentent un score humanitaire. C’est la raison de rouvrir l’application avant d’en avoir besoin.</p><p>Le témoin valide, jamais le secouriste lui-même. Et le score est plafonné chaque semaine.</p></article>
+  </div>
+</section>
+
+<section class="canaux">
+  <div><h2>Quand le réseau lâche, l’alerte passe quand même.</h2><p>La démo permet de couper le réseau pour voir chaque canal prendre le relais.</p></div>
+  <dl>
+    <div><dt>Données mobiles</dt><dd>Le canal principal. La notification arrive en quelques secondes.</dd></div>
+    <div><dt>Bluetooth</dt><dd>Quand le réseau est faible, pour se retrouver dans une foule, un marché ou un stade.</dd></div>
+    <div><dt>SMS</dt><dd>Sans données, un message part vers les trois secouristes les plus rapides à venir.</dd></div>
+  </dl>
+</section>
+
+<section class="limites" id="limites">
+  <h2>Ce que VITA refuse de faire</h2>
+  <ul>
+    <li><h3>Remplacer le 1515</h3><p>L’appel au SAMU part en même temps que l’alerte, et le bouton reste visible jusqu’à la fin des soins.</p></li>
+    <li><h3>Déplacer une foule</h3><p>Quatre personnes prévenues, une seule envoyée. Les autres restent disponibles.</p></li>
+    <li><h3>Envoyer un inconnu chez vous</h3><p>À domicile, seuls des secouristes certifiés sont prévenus, avec votre accord. Un code vérifie leur identité.</p></li>
+    <li><h3>Récompenser la prise de risque</h3><p>Le plafond hebdomadaire retire tout intérêt à courir après les points.</p></li>
+  </ul>
+</section>
+
+<section class="suite" id="suite">
+  <div><h2>Où en est le projet</h2><p>Ce que vous voyez est un prototype. Les secouristes sont simulés, les rues, les itinéraires et les modules fonctionnent réellement.</p>
+    <h3>Avant un vrai lancement</h3><ul><li>Un accord de formation avec la Croix-Rouge sénégalaise</li><li>Un avis juridique sur la responsabilité du secouriste bénévole</li><li>Un pilote dans un ou deux quartiers de Dakar</li></ul></div>
+  <div><h3>Un modèle construit par étapes</h3><ol><li><b>Année 1</b>Formation des salariés en entreprise</li><li><b>Année 2</b>Abonnements pour campus et hôpitaux</li><li><b>Année 3</b>Partenariats avec des assureurs, une fois les résultats mesurés</li></ol></div>
+</section>
+
+<section class="fin"><h2>Vivez une alerte des deux côtés.</h2><p>Le témoin à gauche, le secouriste à droite. En lecture automatique, moins d’une minute suffit.</p><a class="btn plein" href="demo.html">Lancer la démo</a></section>
+</main>
+
+<footer class="bas">
+  <p><b>Samba Sall Fall et Henriette Mendy</b><br>École Polytechnique de Thiès, Sénégal</p>
+  <p>Prototype étudiant. En cas d’urgence réelle au Sénégal, appelez le <a href="tel:1515">1515</a>.</p>
+  <p>Sources : <a href="https://www.secourisme.net/IMG/pdf/re_fe_rences_techniques_nationales_-_premiers_secours_citoyen.pdf">Références nationales Premiers secours citoyen, France, juillet 2026</a> (survie par minute) ; National Ambulance Service Ghana, 2014 (Accra). Carte © <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>.</p>
+</footer>
+<script src="js/carte-donnees.js"></script>
+<script src="js/carte.js"></script>
+<script src="js/monde.js"></script>
+<script src="js/contenu.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/telephone.js"></script>
+<script src="js/accueil.js"></script>
+</body>
+</html>

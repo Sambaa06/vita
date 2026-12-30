@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VITA, la démo à deux téléphones</title>
+<meta name="description" content="Une urgence vue des deux côtés : le témoin qui alerte et le secouriste qui arrive.">
+<meta name="theme-color" content="#0a2a5c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/vita.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/telephone.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-demo">
+<header class="demo-haut">
+  <a class="logo" href="index.html">VITA<svg viewBox="0 0 62 30" aria-hidden="true"><path d="M2 17h17l4-6 5 15 6-24 5 19 3-4h18"/></svg></a>
+  <div class="reglages">
+    <div class="groupe" role="group" aria-label="Réseau mobile"><span>Réseau</span><button data-reseau="4g" aria-pressed="true">4G</button><button data-reseau="faible" aria-pressed="false">Faible</button><button data-reseau="coupe" aria-pressed="false">Coupé</button></div>
+    <div class="groupe" role="group" aria-label="Vitesse du trajet"><span>Trajet</span><button data-vitesse="1" aria-pressed="false">×1</button><button data-vitesse="10" aria-pressed="true">×10</button><button data-vitesse="25" aria-pressed="false">×25</button></div>
+  </div>
+</header>
+<main class="demo">
+  <section class="recit" aria-live="polite">
+    <h1 id="r-titre"></h1>
+    <p id="r-texte"></p>
+    <div class="commandes">
+      <button class="btn plein" id="auto"></button>
+      <button class="btn contour" id="pause" aria-pressed="false"></button>
+      <button class="btn contour" id="raz"></button>
+    </div>
+    <ol id="journal" aria-label="Journal de l’alerte"></ol>
+  </section>
+  <div class="onglets" role="group" aria-label="Téléphone affiché"><button data-cote="g" aria-pressed="true">Awa, témoin</button><button data-cote="d" aria-pressed="false">Moussa, secouriste</button></div>
+  <section class="duo" data-cote="g">
+    <figure><div class="coque"><div id="tel-g"></div></div><figcaption><b>Awa</b>, témoin</figcaption></figure>
+    <figure><div class="coque"><div id="tel-d"></div></div><figcaption><b>Moussa</b>, secouriste</figcaption></figure>
+  </section>
+</main>
+<footer class="ligne"><canvas id="ecg" role="img" aria-label="Chronologie de l’alerte, de 0 à 17 minutes"></canvas><p>Secouristes et durées simulés. 17 min : délai moyen d’une ambulance mesuré à Accra (Ghana, 2014). Il n’existe pas de chiffre public pour Dakar.</p></footer>
+<script src="js/carte-donnees.js"></script>
+<script src="js/carte.js"></script>
+<script src="js/monde.js"></script>
+<script src="js/contenu.js"></script>
+<script src="js/modules.js"></script>
+<script src="js/telephone.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>

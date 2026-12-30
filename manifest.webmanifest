@@ -1,0 +1,17 @@
+{
+  "name": "VITA, le médecin avant la mort",
+  "short_name": "VITA",
+  "description": "Prototype : alerter les secouristes proches et apprendre les premiers gestes, à Dakar.",
+  "lang": "fr",
+  "start_url": "app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef5f9",
+  "theme_color": "#0a2a5c",
+  "icons": [
+    { "src": "icons/vita-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/vita-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/vita-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
